@@ -2,7 +2,8 @@ NEED STATEMENT-The machine  can convert their huge amount of scarp into compact 
 
 SOLUTION -It is difficult to crush paper cups manually. A paper cup crusher can process a large number of cups in a short amount of time, significantly faster than manual crushing. This is especially beneficial in high-volume settings like cafes and events. Automating the crushing process reduces the need for manual labor, allowing staff to focus on other important tasks. This can lead to cost savings in labor expenses. 
 
-WORKING-1. Feed Mechanism:
+WORKING-Our paper cup crusher is not fully manually handled. It can be run by the programming by using a ESP-32 board, So it can intaite or crush the paper cups automatically and efficiently
+1. Feed Mechanism:
 
 • The process begins when used paper cups are fed into the machine through a designated inlet. The design may include a hopper or chute to guide the cups into the crushing chamber.
 
