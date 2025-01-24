@@ -64,7 +64,7 @@ Volume = Volume(1) + Volume(2) = 36.310^-6 + 14.1310^-6 = 50.430*10^-6 cubic met
 
 Mass,m = rhovolume
 
-rho = 550 kgm^-3
+rho = 1330 kgm^-3
 
 m = 55050.43010^-6 = 277936.5*10^-6 = 0.0277kg
 
