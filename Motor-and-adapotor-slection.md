@@ -87,6 +87,7 @@ Safety factor = 1.5
 T = 4.7894*1.5 = 7.1833 kgcm = 7.1833/2 = 3.59~3.6
 
 Therefore,the size of DC mlotor required is 60 rpm.
+## Adapter Calculations
 
 2.ADAPTER SIZING
 
